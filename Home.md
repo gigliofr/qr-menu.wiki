@@ -1,5 +1,3 @@
-### **Home** (Pagina principale)
-```markdown
 # QR Menu - Wiki
 
 Benvenuto nella documentazione completa di QR Menu!
@@ -22,3 +20,8 @@ Benvenuto nella documentazione completa di QR Menu!
 ### Deployment
 - [Deploy su Railway](Deploy-Railway)
 - [Deploy su Google Cloud Run](Deploy-Cloud-Run)
+
+---
+
+Torna al [Repository principale →](https://github.com/gigliofr/qr-menu)
+```
