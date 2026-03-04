@@ -19,4 +19,3 @@ PORT=8080
 ## URL
 
 Production: https://qr-menu-staging.up.railway.app
-```
