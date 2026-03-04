@@ -1,6 +1,3 @@
-```markdown
-# Deploy su Railway
-
 ## Setup
 
 1. Crea account su [Railway.app](https://railway.app)
